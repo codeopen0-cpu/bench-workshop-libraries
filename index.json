@@ -168,9 +168,9 @@
   {
    "id": "household-lab",
    "name": "Household physics lab",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "author": "Bench Workshop",
-   "description": "Everyday things for physics experiments, at their real sizes and weights: boxes and tubes, marbles, ping pong balls, a toy car, a hollow can and a solid cylinder, sticks, clips, washers, nuts and coins, pendulum weights, CDs and jar lids, track liners that slip or grip (wax paper, foil, tape, felt), a stopwatch, and the stands, frames, ramps, curved tracks, straw-sleeve axles and carts to build with. Strings are the app's own: select a part, Rubber band..., then make it Cotton string, Yarn or Fishing line.",
+   "description": "Everyday things for physics experiments, at their real sizes and weights: boxes and tubes, marbles, ping pong balls, a toy car, a hollow can and a solid cylinder, sticks, clips, washers, nuts and coins, pendulum weights, CDs and jar lids, track liners that slip or grip (wax paper, foil, tape, felt), a stopwatch, and the stands, frames, ramps, curved tracks, straw-sleeve axles and carts to build with. Strings are the app's own: select a part, Rubber band..., then make it Cotton string, Yarn or Fishing line. The steel things (paper and binder clips, washers, nuts, the jar lid, the cup hook and the anchor) are magnetic: the app's magnets (Magnets, in the parts list) pick them up.",
    "category": "Physics lab",
    "parts": [
     "Shoebox (open)",
@@ -219,12 +219,12 @@
     "Spinning disc stand"
    ],
    "url": "libraries/household-lab.benchlib",
-   "size": 38581,
+   "size": 40549,
    "can": [
     "move",
     "have controls in the run panel"
    ],
-   "needsApp": "0.17.4"
+   "needsApp": "0.17.8"
   },
   {
    "id": "ir-remote",

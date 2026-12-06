@@ -149,6 +149,30 @@
    "needsApp": "0.4.0"
   },
   {
+   "id": "fluids-heat",
+   "name": "Fluids and heat",
+   "version": "1.0.0",
+   "author": "Bench Workshop",
+   "description": "Parts that move, measure and heat liquids: a 12 V water pump, a solenoid valve on a water supply, a float switch, a water level sensor, a YF-S201 flow sensor, a 40 W heater cartridge and a K-type thermocouple with an AD8495 amplifier. Plus two materials: glycerine and Field's metal (melts at 62 C, in hot water).",
+   "category": "Fluids and heat",
+   "parts": [
+    "Water pump, 12 V (submersible)",
+    "Solenoid valve, 12 V (on a water supply)",
+    "Float switch",
+    "Water level sensor (analog strip)",
+    "Flow sensor YF-S201 (with funnel)",
+    "Heater cartridge, 12 V 40 W",
+    "Thermocouple, K-type, with AD8495 amplifier",
+    "MOSFET switch module (D4184, 15 A)"
+   ],
+   "url": "libraries/fluids-heat.benchlib",
+   "size": 25924,
+   "can": [
+    "make sounds"
+   ],
+   "needsApp": "0.19.0"
+  },
+  {
    "id": "gps-neo6m",
    "name": "GPS module (NEO-6M)",
    "version": "1.0.0",
